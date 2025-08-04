@@ -1,0 +1,5 @@
+import random as r
+first = int(input("введите с какого числа начнется диапазон: ")) 
+second = int(input("введите каким числом закончится диапазон: ")) 
+rand = r.randint(first, second) 
+print(rand) 
